@@ -1,7 +1,7 @@
 {
   "version": 1,
   "owner": "Lee Denning",
-  "updatedAt": "2026-11-26T15:52:47Z",
+  "updatedAt": "2026-11-30T15:47:07Z",
   "applications": [
     {
       "id": "app-gc-ai-csm",
@@ -1194,11 +1194,11 @@
       "company": "DigiCert",
       "role": "Solutions Engineer",
       "jobUrl": "https://www.digicert.com/careers/?gh_jid=8890918002",
-      "status": "Applied",
+      "status": "Not hired",
       "appliedOn": "2026-10-19",
       "location": "US Remote",
       "interviews": [],
-      "notes": "Applied Oct 19, 2026 ~9:10 AM MT (CSE resume). OTE $170K-$210K (base $119K-$150.5K)."
+      "notes": "Applied Oct 19, 2026 ~9:10 AM MT (CSE resume). OTE $170K-$210K (base $119K-$150.5K). Nov 28, 2026: Not selected; DigiCert proceeding with other candidates."
     },
     {
       "id": "cyberhaven-tam",
@@ -1240,9 +1240,14 @@
           "id": "gitlab-csa-gavin-peltz",
           "at": "2026-11-09T15:00",
           "kind": "Interview with CSM manager"
+        },
+        {
+          "id": "gitlab-csa-luke-stahlman",
+          "at": "2026-11-30T14:00",
+          "kind": "Interview with Staff Customer Success Architect (30 min, Zoom)"
         }
       ],
-      "notes": "Applied by Scout Oct 19, 2026 9:22 AM MT with CSE resume. Pay not on posting.\nOct 21: Recruiter screening call scheduled for Mon Oct 26, 11:00\u201311:30 AM MT.\nOct 26: GitLab rescheduled the recruiter screen to Thu Oct 29, 12:30-1:00 PM MT.\nOct 30, 2026: Passed recruiter screen. Next interview with the Manager of Customer Success Management; Lee submitted availability Oct 30, time TBD.\nNov 2, 2026: GitLab said Lee's submitted times don't work this week; interview with the Manager of Customer Success Management expected sometime next week (week of Nov 9), time TBD. Nov 4, 2026: Interview with the Manager of Customer Success Management scheduled Mon Nov 9, 3:00-3:30 PM MT (Zoom).\nNov 24, 2026: The recruiter said the Nov 9 interview with Gavin got positive feedback. The next step is a 30-minute interview with another member of Gavin's team; Lee submitted availability, time TBD."
+      "notes": "Applied by Scout Oct 19, 2026 9:22 AM MT with CSE resume. Pay not on posting.\nOct 21: Recruiter screening call scheduled for Mon Oct 26, 11:00\u201311:30 AM MT.\nOct 26: GitLab rescheduled the recruiter screen to Thu Oct 29, 12:30-1:00 PM MT.\nOct 30, 2026: Passed recruiter screen. Next interview with the Manager of Customer Success Management; Lee submitted availability Oct 30, time TBD.\nNov 2, 2026: GitLab said Lee's submitted times don't work this week; interview with the Manager of Customer Success Management expected sometime next week (week of Nov 9), time TBD. Nov 4, 2026: Interview with the Manager of Customer Success Management scheduled Mon Nov 9, 3:00-3:30 PM MT (Zoom).\nNov 24, 2026: The recruiter said the Nov 9 interview with Gavin got positive feedback. The next step is a 30-minute interview with another member of Gavin's team; Lee submitted availability, time TBD. Nov 30, 2026: Next interview confirmed Mon Nov 30, 2:00-2:30 PM MT with Luke Stahlman (Staff CSA), Zoom."
     },
     {
       "id": "stripe-tam-billing",
@@ -1924,11 +1929,11 @@
       "company": "Camunda",
       "role": "Technical Account Manager - USA",
       "jobUrl": "https://jobs.ashbyhq.com/camunda/cdc6bcf5-ba9a-48c7-901b-865ecf854c2e",
-      "status": "Applied",
+      "status": "Not hired",
       "appliedOn": "2026-11-02",
       "location": "Remote (US)",
       "interviews": [],
-      "notes": "$150.1K-$242K; ask $185K. TAM resume. Applied Nov 2, 2026 9:08 AM MT."
+      "notes": "$150.1K-$242K; ask $185K. TAM resume. Applied Nov 2, 2026 9:08 AM MT. Nov 30, 2026: Not selected; team not shortlisting for next steps."
     },
     {
       "id": "atlassian-sr-solutions-architect",
