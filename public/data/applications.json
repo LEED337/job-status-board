@@ -1,7 +1,7 @@
 {
   "version": 1,
   "owner": "Lee Denning",
-  "updatedAt": "2026-11-30T15:47:07Z",
+  "updatedAt": "2026-12-01T15:45:07Z",
   "applications": [
     {
       "id": "app-gc-ai-csm",
@@ -1243,11 +1243,11 @@
         },
         {
           "id": "gitlab-csa-luke-stahlman",
-          "at": "2026-11-30T14:00",
+          "at": "2026-12-01T12:30",
           "kind": "Interview with Staff Customer Success Architect (30 min, Zoom)"
         }
       ],
-      "notes": "Applied by Scout Oct 19, 2026 9:22 AM MT with CSE resume. Pay not on posting.\nOct 21: Recruiter screening call scheduled for Mon Oct 26, 11:00\u201311:30 AM MT.\nOct 26: GitLab rescheduled the recruiter screen to Thu Oct 29, 12:30-1:00 PM MT.\nOct 30, 2026: Passed recruiter screen. Next interview with the Manager of Customer Success Management; Lee submitted availability Oct 30, time TBD.\nNov 2, 2026: GitLab said Lee's submitted times don't work this week; interview with the Manager of Customer Success Management expected sometime next week (week of Nov 9), time TBD. Nov 4, 2026: Interview with the Manager of Customer Success Management scheduled Mon Nov 9, 3:00-3:30 PM MT (Zoom).\nNov 24, 2026: The recruiter said the Nov 9 interview with Gavin got positive feedback. The next step is a 30-minute interview with another member of Gavin's team; Lee submitted availability, time TBD. Nov 30, 2026: Next interview confirmed Mon Nov 30, 2:00-2:30 PM MT with Luke Stahlman (Staff CSA), Zoom."
+      "notes": "Applied by Scout Oct 19, 2026 9:22 AM MT with CSE resume. Pay not on posting.\nOct 21: Recruiter screening call scheduled for Mon Oct 26, 11:00\u201311:30 AM MT.\nOct 26: GitLab rescheduled the recruiter screen to Thu Oct 29, 12:30-1:00 PM MT.\nOct 30, 2026: Passed recruiter screen. Next interview with the Manager of Customer Success Management; Lee submitted availability Oct 30, time TBD.\nNov 2, 2026: GitLab said Lee's submitted times don't work this week; interview with the Manager of Customer Success Management expected sometime next week (week of Nov 9), time TBD. Nov 4, 2026: Interview with the Manager of Customer Success Management scheduled Mon Nov 9, 3:00-3:30 PM MT (Zoom).\nNov 24, 2026: The recruiter said the Nov 9 interview with Gavin got positive feedback. The next step is a 30-minute interview with another member of Gavin's team; Lee submitted availability, time TBD. Nov 30, 2026: Next interview confirmed Mon Nov 30, 2:00-2:30 PM MT with Luke Stahlman (Staff CSA), Zoom. Dec 1, 2026: GitLab rescheduled the Luke Stahlman interview from Mon Nov 30 2:00 PM to Tue Dec 1, 12:30-1:00 PM MT (Zoom)."
     },
     {
       "id": "stripe-tam-billing",
@@ -2993,8 +2993,14 @@
       "status": "Interviewing",
       "appliedOn": "2026-11-23",
       "location": "",
-      "interviews": [],
-      "notes": "Nov 23, 2026: Recruiter said panel interviews will finish before a final-round decision; update expected next week."
+      "interviews": [
+        {
+          "id": "everpure-csm-commercial-video",
+          "at": "2026-12-01T17:00",
+          "kind": "Video interview (Zoom)"
+        }
+      ],
+      "notes": "Nov 23, 2026: Recruiter said panel interviews will finish before a final-round decision; update expected next week. Nov 30, 2026: Everpure Talent Ops scheduled a video interview Tue Dec 1, 5:00-5:45 PM MT."
     }
   ]
 }
