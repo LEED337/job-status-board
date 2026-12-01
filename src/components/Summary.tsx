@@ -34,6 +34,53 @@ type SummaryProps = {
 const CUTOUT = "58%";
 const CENTER_FILL = "#10101a";
 const CENTER_RING = "#000000";
+/** Hired is a fixed 1/16 of the circle, centered on 12 o'clock. */
+const HIRED_TURN = -11.25;
+
+type StatusSlice = {
+  status: ApplicationStatus;
+  count: number;
+  weight: number;
+};
+
+function chartSlices(key: string): { slices: SliceModel; rotation: number } {
+  const values = key.split(",").map(Number);
+  const counts = STATUSES.map((status, index) => ({ status, count: values[index] ?? 0 }));
+  const hired = counts.find((item) => item.status === "Hired")?.count ?? 0;
+  const present = counts.filter((item) => item.count > 0);
+  if (hired <= 0) {
+    return {
+      rotation: 0,
+      slices: {
+        items: present.map((item) => ({ ...item, weight: item.count })),
+        spacer: false,
+      },
+    };
+  }
+  const others = counts.filter((item) => item.status !== "Hired" && item.count > 0);
+  const otherTotal = others.reduce((sum, item) => sum + item.count, 0);
+  const items: StatusSlice[] = [{ status: "Hired", count: hired, weight: 1 }];
+  let used = 0;
+  others.forEach((item, index) => {
+    const weight = index === others.length - 1 ? 15 - used : (item.count / otherTotal) * 15;
+    used += weight;
+    items.push({ ...item, weight });
+  });
+  return {
+    rotation: HIRED_TURN,
+    slices: { items, spacer: otherTotal === 0 },
+  };
+}
+
+type SliceModel = {
+  items: StatusSlice[];
+  /** Transparent remainder so a lone Hired wedge stays 1/16 of the circle. */
+  spacer: boolean;
+};
+
+function finite(value: number | null | undefined): value is number {
+  return typeof value === "number" && Number.isFinite(value);
+}
 
 const centerDisc: Plugin<"doughnut"> = {
   id: "centerDisc",
@@ -41,7 +88,7 @@ const centerDisc: Plugin<"doughnut"> = {
     const element = chart.getDatasetMeta(0).data[0];
     if (!(element instanceof ArcElement)) return;
     const { x, y, innerRadius } = element.getProps(["x", "y", "innerRadius"], true);
-    if (x === null || y === null || innerRadius === null || innerRadius <= 0) return;
+    if (!finite(x) || !finite(y) || !finite(innerRadius) || innerRadius <= 0) return;
     const ring = innerRadius * 0.16;
     const { ctx } = chart;
     ctx.save();
@@ -56,7 +103,91 @@ const centerDisc: Plugin<"doughnut"> = {
   },
 };
 
-const DOUGHNUT_PLUGINS = [centerDisc];
+/** Trophy centered in the gold Hired wedge. Drawn after the arcs so it sits on the gold. */
+const hiredTrophy: Plugin<"doughnut"> = {
+  id: "hiredTrophy",
+  afterDatasetsDraw(chart) {
+    const labels = chart.data.labels ?? [];
+    const index = labels.findIndex((label) => label === "Hired");
+    if (index < 0) return;
+    const element = chart.getDatasetMeta(0).data[index];
+    if (!(element instanceof ArcElement)) return;
+    const { x, y, startAngle, endAngle, innerRadius, outerRadius } = element.getProps(
+      ["x", "y", "startAngle", "endAngle", "innerRadius", "outerRadius"],
+      false,
+    );
+    const optionOffset = element.options.offset;
+    const offset = finite(optionOffset) ? optionOffset : 0;
+    if (!finite(x) || !finite(y) || !finite(startAngle) || !finite(endAngle)) return;
+    if (!finite(innerRadius) || !finite(outerRadius) || outerRadius <= innerRadius) return;
+    let sweep = endAngle - startAngle;
+    if (sweep < 0) sweep += Math.PI * 2;
+    if (sweep < 0.04) return;
+    const mid = startAngle + sweep / 2;
+    const centerX = x + Math.cos(mid) * offset;
+    const centerY = y + Math.sin(mid) * offset;
+    const safeInner = innerRadius * 1.1;
+    const safeOuter = outerRadius - 2;
+    const thickness = safeOuter - safeInner;
+    if (thickness < 8) return;
+    const midRadius = (safeInner + safeOuter) / 2;
+    const arcLength = midRadius * sweep;
+    const height = Math.min(thickness * 0.84, (arcLength * 0.74) / 0.82);
+    if (height < 10) return;
+    const trophyX = centerX + Math.cos(mid) * midRadius;
+    const trophyY = centerY + Math.sin(mid) * midRadius;
+    const { ctx } = chart;
+    ctx.save();
+    ctx.beginPath();
+    ctx.arc(centerX, centerY, outerRadius - 1, startAngle, endAngle);
+    ctx.arc(centerX, centerY, safeInner, endAngle, startAngle, true);
+    ctx.closePath();
+    ctx.clip();
+    drawTrophy(ctx, trophyX, trophyY, height);
+    ctx.restore();
+  },
+};
+
+function drawTrophy(ctx: CanvasRenderingContext2D, x: number, y: number, height: number) {
+  const unit = height / 26;
+  ctx.save();
+  ctx.translate(x, y);
+  ctx.fillStyle = "#1a1200";
+  ctx.strokeStyle = "#1a1200";
+  ctx.lineWidth = Math.max(1.25, height * 0.065);
+  ctx.lineCap = "round";
+  ctx.lineJoin = "round";
+
+  ctx.beginPath();
+  ctx.moveTo(-7 * unit, -12 * unit);
+  ctx.lineTo(7 * unit, -12 * unit);
+  ctx.lineTo(4.6 * unit, 1.4 * unit);
+  ctx.quadraticCurveTo(0, 4.4 * unit, -4.6 * unit, 1.4 * unit);
+  ctx.closePath();
+  ctx.fill();
+
+  ctx.fillRect(-8 * unit, -13.4 * unit, 16 * unit, 2.1 * unit);
+
+  ctx.beginPath();
+  ctx.arc(-7.4 * unit, -6.2 * unit, 3.1 * unit, Math.PI * 0.45, Math.PI * 1.55);
+  ctx.stroke();
+  ctx.beginPath();
+  ctx.arc(7.4 * unit, -6.2 * unit, 3.1 * unit, Math.PI * 1.45, Math.PI * 0.55);
+  ctx.stroke();
+
+  ctx.fillRect(-1.5 * unit, 2.6 * unit, 3 * unit, 4.4 * unit);
+
+  ctx.beginPath();
+  ctx.moveTo(-6.4 * unit, 7.2 * unit);
+  ctx.lineTo(6.4 * unit, 7.2 * unit);
+  ctx.lineTo(5 * unit, 11.2 * unit);
+  ctx.lineTo(-5 * unit, 11.2 * unit);
+  ctx.closePath();
+  ctx.fill();
+  ctx.restore();
+}
+
+const DOUGHNUT_PLUGINS = [centerDisc, hiredTrophy];
 
 function usePrefersReducedMotion(): boolean {
   const [reduced, setReduced] = useState(
@@ -94,26 +225,37 @@ function StatusDoughnut({
 }) {
   const key = countsKey(counts);
   const { data, options } = useMemo(() => {
-    const values = key.split(",").map(Number);
-    const slices = STATUSES.flatMap((status, index) => {
-      const count = values[index] ?? 0;
-      return count > 0 ? [{ status, count }] : [];
-    });
-    const empty = slices.length === 0;
-    const colors = empty ? ["#d0d0d0"] : slices.map((slice) => STATUS_META[slice.status].soft);
+    const { slices, rotation } = chartSlices(key);
+    const empty = slices.items.length === 0;
+    const labels = empty ? ["No applications"] : slices.items.map((slice) => slice.status);
+    const weights = empty ? [1] : slices.items.map((slice) => slice.weight);
+    const colors = empty ? ["#d0d0d0"] : slices.items.map((slice) => STATUS_META[slice.status].soft);
+    const borders = empty ? ["#d0d0d0"] : slices.items.map(() => "#111111");
+    const borderWidths = empty
+      ? [0]
+      : slices.items.map((slice) => (rotation !== 0 && slice.status === "Hired" ? 0 : 1));
+    const hoverOffsets = empty ? [0] : slices.items.map(() => 6);
+    if (slices.spacer) {
+      labels.push("");
+      weights.push(15);
+      colors.push("rgba(0,0,0,0)");
+      borders.push("rgba(0,0,0,0)");
+      borderWidths.push(0);
+      hoverOffsets.push(0);
+    }
     const chartData: ChartData<"doughnut", number[], string> = {
-      labels: empty ? ["No applications"] : slices.map((slice) => slice.status),
+      labels,
       datasets: [
         {
-          data: empty ? [1] : slices.map((slice) => slice.count),
+          data: weights,
           backgroundColor: colors,
           hoverBackgroundColor: colors,
-          borderColor: empty ? "#d0d0d0" : "#111111",
-          hoverBorderColor: empty ? "#d0d0d0" : "#111111",
-          borderWidth: empty ? 0 : 1,
-          hoverBorderWidth: empty ? 0 : 1,
+          borderColor: borders,
+          hoverBorderColor: borders,
+          borderWidth: borderWidths,
+          hoverBorderWidth: borderWidths,
           borderAlign: "inner",
-          hoverOffset: empty ? 0 : 6,
+          hoverOffset: hoverOffsets,
         },
       ],
     };
@@ -121,7 +263,7 @@ function StatusDoughnut({
       responsive: true,
       maintainAspectRatio: false,
       cutout: CUTOUT,
-      rotation: 0,
+      rotation,
       radius: "94%",
       animation: reduced
         ? false
@@ -142,9 +284,13 @@ function StatusDoughnut({
           bodyFont: { weight: 500, size: 12 },
           displayColors: true,
           boxPadding: 4,
+          filter(item) {
+            return item.dataIndex < slices.items.length;
+          },
           callbacks: {
             label(context) {
-              const count = typeof context.parsed === "number" ? context.parsed : 0;
+              const count = slices.items[context.dataIndex]?.count;
+              if (count === undefined) return "";
               const noun = count === 1 ? "application" : "applications";
               return `${count} ${noun}`;
             },
