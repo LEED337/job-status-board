@@ -19,18 +19,25 @@ export function Shell({ title, subtitle, embed = false, actions, center, footer,
       <div className="mx-auto flex w-full max-w-[1160px] flex-col gap-4">
         {!embed ? (
           <div className="flex w-full justify-center">
-            <img
-              src="/banner.png"
-              alt="Lee's Job Adventure!"
-              className="h-auto w-full max-w-[1160px] overflow-hidden object-contain"
-              style={{
-                // Source radii (px on the 1908×544 image): TL 32, TR 12, BR 8, BL 30.
-                // Horizontal % is of width and vertical % is of height, so each corner
-                // stays circular as the banner scales.
-                borderRadius:
-                  "calc(32 / 1908 * 100%) calc(12 / 1908 * 100%) calc(8 / 1908 * 100%) calc(30 / 1908 * 100%) / calc(32 / 544 * 100%) calc(12 / 544 * 100%) calc(8 / 544 * 100%) calc(30 / 544 * 100%)",
-              }}
-            />
+            <div
+              className="flex w-full max-w-[1160px] items-center justify-center border-[3px] border-[#0a0a0a] bg-[#ace8c8] px-4 py-3 sm:px-8 sm:py-5"
+              style={{ borderRadius: "22px 12px 8px 20px" }}
+            >
+              <div className="flex items-center gap-[0.4em] text-[clamp(1.35rem,7.2vw,6.75rem)]">
+                <p
+                  className="m-0 leading-none"
+                  style={{
+                    fontFamily: '"Press Start 2P", ui-monospace, monospace',
+                    color: "#ffffff",
+                    WebkitTextStroke: "0.12em #0a0a0a",
+                    paintOrder: "stroke fill",
+                  }}
+                >
+                  JobYeti
+                </p>
+                <img src="/jobyeti.png" alt="JobYeti mascot" className="h-[1.2em] w-auto shrink-0" />
+              </div>
+            </div>
           </div>
         ) : null}
         <div

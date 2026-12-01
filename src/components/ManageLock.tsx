@@ -18,7 +18,7 @@ export function ManageLock({ embed = false, notice = null, onUnlock }: ManageLoc
   const [pending, setPending] = useState(false);
 
   useEffect(() => {
-    document.title = "Manage · Job search";
+    document.title = "Manage · JobYeti";
   }, []);
 
   const submit = async (event: FormEvent) => {

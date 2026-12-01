@@ -182,7 +182,7 @@ function ManageEditor({ onLock }: { onLock: (message: string) => void }) {
   }, []);
 
   useEffect(() => {
-    document.title = "Manage · Job search";
+    document.title = "Manage · JobYeti";
   }, []);
 
   const dirty = useMemo(() => {

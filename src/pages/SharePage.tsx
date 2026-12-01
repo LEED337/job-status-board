@@ -57,7 +57,7 @@ export function SharePage() {
 
   useEffect(() => {
     const owner = board?.owner;
-    document.title = owner ? `Job search · ${owner}` : "Job search";
+    document.title = owner ? `JobYeti · ${owner}` : "JobYeti";
   }, [board?.owner]);
 
   return (
