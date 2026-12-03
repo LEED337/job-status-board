@@ -1,7 +1,7 @@
 {
   "version": 1,
   "owner": "Lee Denning",
-  "updatedAt": "2026-12-01T15:45:07Z",
+  "updatedAt": "2026-12-03T15:44:30Z",
   "applications": [
     {
       "id": "app-gc-ai-csm",
@@ -3001,6 +3001,37 @@
         }
       ],
       "notes": "Nov 23, 2026: Recruiter said panel interviews will finish before a final-round decision; update expected next week. Nov 30, 2026: Everpure Talent Ops scheduled a video interview Tue Dec 1, 5:00-5:45 PM MT."
+    },
+    {
+      "id": "divine-talent-ai-ml-engineer",
+      "company": "Divine Talent",
+      "role": "AI/ML Engineer (Entry Level)",
+      "jobUrl": "https://www.linkedin.com/jobs/view/4495966818/",
+      "status": "Applied",
+      "appliedOn": "2026-12-01",
+      "location": "United States",
+      "interviews": [],
+      "notes": "Applied via LinkedIn Easy Apply."
+    },
+    {
+      "id": "wgu-senior-cloud-engineer",
+      "company": "Western Governors University",
+      "role": "Senior Cloud Engineer",
+      "status": "Applied",
+      "appliedOn": "2026-12-01",
+      "location": "",
+      "interviews": [],
+      "notes": "Workday confirmation; may be contacted by Sage virtual recruiting assistant."
+    },
+    {
+      "id": "databricks-delivery-solutions-architect-dnb",
+      "company": "Databricks",
+      "role": "Delivery Solutions Architect, Digital Native Business",
+      "status": "Applied",
+      "appliedOn": "2026-12-02",
+      "location": "Remote (US)",
+      "interviews": [],
+      "notes": "Greenhouse confirmation Dec 2, 2026."
     }
   ]
 }
