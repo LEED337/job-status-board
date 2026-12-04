@@ -1,7 +1,7 @@
 {
   "version": 1,
   "owner": "Lee Denning",
-  "updatedAt": "2026-12-03T15:44:30Z",
+  "updatedAt": "2026-12-04T15:47:03Z",
   "applications": [
     {
       "id": "app-gc-ai-csm",
@@ -2998,9 +2998,14 @@
           "id": "everpure-csm-commercial-video",
           "at": "2026-12-01T17:00",
           "kind": "Video interview (Zoom)"
+        },
+        {
+          "id": "everpure-csm-commercial-video-2",
+          "at": "2026-12-03T12:00",
+          "kind": "Video interview (Zoom) with Sr. Director, Customer Success"
         }
       ],
-      "notes": "Nov 23, 2026: Recruiter said panel interviews will finish before a final-round decision; update expected next week. Nov 30, 2026: Everpure Talent Ops scheduled a video interview Tue Dec 1, 5:00-5:45 PM MT."
+      "notes": "Nov 23, 2026: Recruiter said panel interviews will finish before a final-round decision; update expected next week. Nov 30, 2026: Everpure Talent Ops scheduled a video interview Tue Dec 1, 5:00-5:45 PM MT. Dec 3, 2026: Everpure scheduled a second video interview Thu Dec 3, 12:00-12:30 PM MT with Aaron Kramer (Sr. Director, Customer Success)."
     },
     {
       "id": "divine-talent-ai-ml-engineer",
@@ -3017,11 +3022,17 @@
       "id": "wgu-senior-cloud-engineer",
       "company": "Western Governors University",
       "role": "Senior Cloud Engineer",
-      "status": "Applied",
+      "status": "Interviewing",
       "appliedOn": "2026-12-01",
       "location": "",
-      "interviews": [],
-      "notes": "Workday confirmation; may be contacted by Sage virtual recruiting assistant."
+      "interviews": [
+        {
+          "id": "wgu-senior-cloud-engineer-1",
+          "at": "2026-12-04T09:00",
+          "kind": "Virtual interview (Teams, 30 min) with Ethan Hall"
+        }
+      ],
+      "notes": "Dec 3, 2026: Sage scheduling assistant invited Lee to a 30-minute virtual interview; confirmed Fri Dec 4, 2026, 9:00 AM MT via Microsoft Teams with Ethan Hall."
     },
     {
       "id": "databricks-delivery-solutions-architect-dnb",
