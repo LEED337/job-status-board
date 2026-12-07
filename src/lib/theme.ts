@@ -4,8 +4,8 @@ export const THEME_STORAGE_KEY = "job-board-theme";
 export type Theme = "light" | "dark";
 
 const PAGE: Record<Theme, string> = {
-  light: "#2a2d32",
-  dark: "#0e1014",
+  light: "#1b3a4b",
+  dark: "#061117",
 };
 
 export function systemTheme(): Theme {
