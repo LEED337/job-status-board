@@ -536,7 +536,7 @@ export function Summary({ applications, now }: SummaryProps) {
 
   return (
     <section className="grid gap-4 lg:grid-cols-[minmax(0,1fr)_minmax(300px,400px)]" aria-label="Summary">
-      <div className="flex h-full flex-col rounded-[22px] border-[3px] border-black bg-white p-4 sm:p-6">
+      <div className="flex h-full flex-col rounded-[22px] border-[3px] border-black bg-ice p-4 sm:p-6">
         <div className="flex flex-1 items-center justify-center py-1">
           <StatusDoughnut counts={counts} total={total} reduced={reduced} label={label} />
         </div>
