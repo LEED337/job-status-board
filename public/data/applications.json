@@ -1,7 +1,7 @@
 {
   "version": 1,
   "owner": "Lee Denning",
-  "updatedAt": "2026-12-04T15:47:03Z",
+  "updatedAt": "2026-12-07T15:49:59Z",
   "applications": [
     {
       "id": "app-gc-ai-csm",
@@ -2305,11 +2305,11 @@
       "company": "Myriad360",
       "role": "Junior AI and Automation Engineer",
       "jobUrl": "https://boards.greenhouse.io/myriad360/jobs/8930382002?gh_jid=8930382002",
-      "status": "Applied",
+      "status": "Not hired",
       "appliedOn": "2026-11-05",
       "location": "Remote (US)",
       "interviews": [],
-      "notes": "Applied Nov 5, 2026 ~9:31 AM MT via Greenhouse (confirmation email). NYC posting shows $85K base; compensation may vary by geography. Role matched to Junior AI & Automation Engineer posting active at apply time (Greenhouse email did not name the title)."
+      "notes": "Applied Nov 5, 2026 ~9:31 AM MT via Greenhouse (confirmation email). NYC posting shows $85K base; compensation may vary by geography. Role matched to Junior AI & Automation Engineer posting active at apply time (Greenhouse email did not name the title). Dec 4, 2026: Rejection email received."
     },
     {
       "id": "ringcentral-tsm",
@@ -2562,11 +2562,11 @@
       "company": "Omnissa",
       "role": "Senior Architect, Professional Services",
       "jobUrl": "https://www.linkedin.com/jobs/view/4480266875/",
-      "status": "Applied",
+      "status": "Not hired",
       "appliedOn": "2026-11-10",
       "location": "Remote US",
       "interviews": [],
-      "notes": "Applied Nov 10, 2026 (Workday R-101877) with CSE resume. $170K-$220K + bonus."
+      "notes": "Applied Nov 10, 2026 (Workday R-101877) with CSE resume. $170K-$220K + bonus. Dec 7, 2026: Rejection email received."
     },
     {
       "id": "orange-logic-technical-solutions-architect",
@@ -2786,7 +2786,7 @@
           "kind": "Interview"
         }
       ],
-      "notes": "Applied Nov 12, 2026. Pay $114.6K–$234.6K. Nov 13, 2026: Interview scheduled for Tue Nov 17, 2026 at 11:30 AM MT. Nov 17, 2026: Interview completed. Oracle is checking whether the role can be remote. Nov 19, 2026: Next interview scheduled for Fri Nov 20, 2026 at 10:30 AM MT. Nov 24, 2026: No interviewer joined the Zoom (no-show). Lee emailed Oracle about it, and rescheduling is pending."
+      "notes": "Applied Nov 12, 2026. Pay $114.6K–$234.6K. Nov 13, 2026: Interview scheduled for Tue Nov 17, 2026 at 11:30 AM MT. Nov 17, 2026: Interview completed. Oracle is checking whether the role can be remote. Nov 19, 2026: Next interview scheduled for Fri Nov 20, 2026 at 10:30 AM MT. Nov 24, 2026: No interviewer joined the Zoom (no-show). Lee emailed Oracle about it, and rescheduling is pending. Dec 5, 2026: Oracle sent a candidate survey. Dec 7, 2026: Lee emailed the recruiter asking whether the role is still open and whether the Nov 24 no-show interview can be rescheduled."
     },
     {
       "id": "oracle-oci-cloud-architect",
@@ -3032,7 +3032,7 @@
           "kind": "Virtual interview (Teams, 30 min) with Ethan Hall"
         }
       ],
-      "notes": "Dec 3, 2026: Sage scheduling assistant invited Lee to a 30-minute virtual interview; confirmed Fri Dec 4, 2026, 9:00 AM MT via Microsoft Teams with Ethan Hall."
+      "notes": "Dec 3, 2026: Sage scheduling assistant invited Lee to a 30-minute virtual interview; confirmed Fri Dec 4, 2026, 9:00 AM MT via Microsoft Teams with Ethan Hall. Dec 7, 2026: Sage invited Lee to schedule a 1-hour virtual interview for the next round. Time not booked yet (first options offered: Tue Dec 8, 3:00/3:15/3:30 PM MT)."
     },
     {
       "id": "databricks-delivery-solutions-architect-dnb",
