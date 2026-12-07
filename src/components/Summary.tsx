@@ -34,6 +34,10 @@ type SummaryProps = {
 const CUTOUT = "58%";
 const CENTER_FILL = "#10101a";
 const CENTER_RING = "#000000";
+/** Inner ring stroke as a fraction of the hole radius. */
+const CENTER_RING_SCALE = 0.32;
+/** Outline on every status wedge, in CSS pixels. Chart.js insets it inside the arc. */
+const WEDGE_BORDER = 2;
 /** Hired is a fixed 1/16 of the circle, centered on 12 o'clock. */
 const HIRED_TURN = -11.25;
 
@@ -89,7 +93,7 @@ const centerDisc: Plugin<"doughnut"> = {
     if (!(element instanceof ArcElement)) return;
     const { x, y, innerRadius } = element.getProps(["x", "y", "innerRadius"], true);
     if (!finite(x) || !finite(y) || !finite(innerRadius) || innerRadius <= 0) return;
-    const ring = innerRadius * 0.16;
+    const ring = innerRadius * CENTER_RING_SCALE;
     const { ctx } = chart;
     ctx.save();
     ctx.beginPath();
@@ -126,8 +130,8 @@ const hiredTrophy: Plugin<"doughnut"> = {
     const mid = startAngle + sweep / 2;
     const centerX = x + Math.cos(mid) * offset;
     const centerY = y + Math.sin(mid) * offset;
-    const safeInner = innerRadius * 1.1;
-    const safeOuter = outerRadius - 2;
+    const safeInner = innerRadius * (1 + CENTER_RING_SCALE / 2 + 0.02);
+    const safeOuter = outerRadius - WEDGE_BORDER - 2;
     const thickness = safeOuter - safeInner;
     if (thickness < 8) return;
     const midRadius = (safeInner + safeOuter) / 2;
@@ -139,7 +143,7 @@ const hiredTrophy: Plugin<"doughnut"> = {
     const { ctx } = chart;
     ctx.save();
     ctx.beginPath();
-    ctx.arc(centerX, centerY, outerRadius - 1, startAngle, endAngle);
+    ctx.arc(centerX, centerY, outerRadius - WEDGE_BORDER - 1, startAngle, endAngle);
     ctx.arc(centerX, centerY, safeInner, endAngle, startAngle, true);
     ctx.closePath();
     ctx.clip();
@@ -231,9 +235,7 @@ function StatusDoughnut({
     const weights = empty ? [1] : slices.items.map((slice) => slice.weight);
     const colors = empty ? ["#d0d0d0"] : slices.items.map((slice) => STATUS_META[slice.status].soft);
     const borders = empty ? ["#d0d0d0"] : slices.items.map(() => "#111111");
-    const borderWidths = empty
-      ? [0]
-      : slices.items.map((slice) => (rotation !== 0 && slice.status === "Hired" ? 0 : 1));
+    const borderWidths = empty ? [0] : slices.items.map(() => WEDGE_BORDER);
     const hoverOffsets = empty ? [0] : slices.items.map(() => 6);
     if (slices.spacer) {
       labels.push("");
