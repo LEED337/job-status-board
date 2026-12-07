@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, interactive-widget=resizes-content" />
-    <meta name="theme-color" content="#2a2d32" />
+    <meta name="theme-color" content="#1b3a4b" />
     <script>
       (function () {
         try {
@@ -15,7 +15,7 @@
               : window.matchMedia("(prefers-color-scheme: dark)").matches
                 ? "dark"
                 : "light";
-          var page = theme === "dark" ? "#0e1014" : "#2a2d32";
+          var page = theme === "dark" ? "#061117" : "#1b3a4b";
           document.documentElement.dataset.theme = theme;
           document.documentElement.style.colorScheme = theme;
           document.documentElement.style.backgroundColor = page;
@@ -38,11 +38,11 @@
     <style>
       html,
       body {
-        background: #2a2d32;
+        background: #1b3a4b;
       }
       html[data-theme="dark"],
       html[data-theme="dark"] body {
-        background: #0e1014;
+        background: #061117;
       }
     </style>
   </head>

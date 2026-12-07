@@ -8,14 +8,14 @@
 */
 :root {
   color-scheme: light;
-  --page: #2a2d32;
+  --page: #1b3a4b;
   --card: #ffffff;
   --ink: #0a0a0a;
   --muted: #3a3a3a;
   --line: #000000;
   --soft: #e8e8e8;
   --sheet: #f0f0f0;
-  --mint: #d4f3e4;
+  --mint: #cfeaf7;
   --row: #ececec;
   --press: #dcdcdc;
   --tint: rgba(0, 0, 0, 0.05);
@@ -64,22 +64,22 @@
 
 html[data-theme="dark"] {
   color-scheme: dark;
-  --page: #0e1014;
-  --card: #1b1e26;
+  --page: #061117;
+  --card: #0a212a;
   --ink: #f3f4f7;
   --muted: #b7bdc8;
   --line: #d5dae3;
-  --soft: #2a303b;
-  --sheet: #242833;
-  --mint: #14352a;
-  --row: #2c323d;
-  --press: #353b48;
+  --soft: #113342;
+  --sheet: #0e2b38;
+  --mint: #cfeaf7;
+  --row: #113645;
+  --press: #143f52;
   --tint: rgba(255, 255, 255, 0.08);
   --hairline: rgba(213, 218, 227, 0.42);
   --rule: rgba(213, 218, 227, 0.32);
   --rule-strong: rgba(213, 218, 227, 0.5);
-  --mint-chip: rgba(255, 255, 255, 0.1);
-  --dots: #14171d;
+  --mint-chip: rgba(255, 255, 255, 0.7);
+  --dots: #081920;
   --dot: rgba(255, 255, 255, 0.09);
   --quiet: #f0d3a4;
   --quiet-bg: #3a2e1c;
@@ -232,6 +232,60 @@ select:focus-visible {
   color: var(--ink) !important;
 }
 
+/* Mint is light ice in both themes. Dark theme type, rules, and chips on it
+   stay readable; filled buttons keep the dark-theme colors they were built for. */
+html[data-theme="dark"] .bg-mint {
+  color: #0a0a0a !important;
+  border-color: #0a0a0a;
+  --rule: rgba(0, 0, 0, 0.15);
+  --rule-strong: rgba(0, 0, 0, 0.2);
+  --color-rule: rgba(0, 0, 0, 0.15);
+  --color-rule-strong: rgba(0, 0, 0, 0.2);
+  --tint: rgba(0, 0, 0, 0.05);
+  --color-tint: rgba(0, 0, 0, 0.05);
+}
+
+html[data-theme="dark"] .bg-mint .text-ink,
+html[data-theme="dark"] .bg-mint [class*="text-ink"] {
+  color: #0a0a0a !important;
+}
+
+html[data-theme="dark"] .bg-mint .text-muted,
+html[data-theme="dark"] .bg-mint [class*="text-muted"] {
+  color: #3a3a3a !important;
+}
+
+html[data-theme="dark"] .bg-mint .text-live {
+  color: #0d5c38 !important;
+}
+
+html[data-theme="dark"] .bg-mint .text-link {
+  color: #0645ad !important;
+}
+
+html[data-theme="dark"] .bg-mint .text-link:hover {
+  color: #053a91 !important;
+}
+
+html[data-theme="dark"] .bg-mint .bg-white,
+html[data-theme="dark"] .bg-mint .bg-white[class*="text-ink"],
+html[data-theme="dark"] .bg-mint .bg-white [class*="text-ink"] {
+  color: var(--ink) !important;
+}
+
+html[data-theme="dark"] .bg-mint .bg-white .text-muted,
+html[data-theme="dark"] .bg-mint .bg-white [class*="text-muted"] {
+  color: var(--muted) !important;
+}
+
+html[data-theme="dark"] .bg-mint [class*="live-bg"] {
+  color: #8fd4b4 !important;
+}
+
+html[data-theme="dark"] .bg-mint [class*="chip-closed-bg"] {
+  color: #f3c0cb !important;
+}
+
 /* Hired: solid gold surface. Locally pins the
    ink and link colors so text stays near-black on gold in dark mode too. */
 .hired-surface {
@@ -263,7 +317,7 @@ select:focus-visible {
     --line: #000000;
     --soft: #e8e8e8;
     --sheet: #f0f0f0;
-    --mint: #d4f3e4;
+    --mint: #cfeaf7;
     --dots: #ffffff;
     --dot: rgba(0, 0, 0, 0.16);
     --quiet: #7a4e12;

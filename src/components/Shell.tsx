@@ -20,7 +20,7 @@ export function Shell({ title, subtitle, embed = false, actions, center, footer,
         {!embed ? (
           <div className="flex w-full justify-center">
             <div
-              className="flex w-full max-w-[1160px] items-center justify-center border-[3px] border-[#0a0a0a] bg-[#ace8c8] px-4 py-3 sm:px-8 sm:py-5"
+              className="flex w-full max-w-[1160px] items-center justify-center border-[3px] border-[#0a0a0a] bg-[#bfe3f5] px-4 py-3 sm:px-8 sm:py-5"
               style={{ borderRadius: "22px 12px 8px 20px" }}
             >
               <div className="flex items-center gap-[0.4em] text-[clamp(1.35rem,7.2vw,6.75rem)]">
