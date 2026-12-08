@@ -1,7 +1,7 @@
 {
   "version": 1,
   "owner": "Lee Denning",
-  "updatedAt": "2026-12-08T15:35:12Z",
+  "updatedAt": "2026-12-08T15:52:58Z",
   "applications": [
     {
       "id": "app-gc-ai-csm",
@@ -1237,17 +1237,17 @@
           "kind": "Recruiter screening call (30 min)"
         },
         {
-          "id": "gitlab-csa-gavin-peltz",
+          "id": "gitlab-csa-manager-interview",
           "at": "2026-11-09T15:00",
           "kind": "Interview with CSM manager"
         },
         {
-          "id": "gitlab-csa-luke-stahlman",
+          "id": "gitlab-csa-staff-csa-interview",
           "at": "2026-12-01T12:30",
           "kind": "Interview with Staff Customer Success Architect (30 min, Zoom)"
         }
       ],
-      "notes": "Applied by Scout Oct 19, 2026 9:22 AM MT with CSE resume. Pay not on posting.\nOct 21: Recruiter screening call scheduled for Mon Oct 26, 11:00\u201311:30 AM MT.\nOct 26: GitLab rescheduled the recruiter screen to Thu Oct 29, 12:30-1:00 PM MT.\nOct 30, 2026: Passed recruiter screen. Next interview with the Manager of Customer Success Management; Lee submitted availability Oct 30, time TBD.\nNov 2, 2026: GitLab said Lee's submitted times don't work this week; interview with the Manager of Customer Success Management expected sometime next week (week of Nov 9), time TBD. Nov 4, 2026: Interview with the Manager of Customer Success Management scheduled Mon Nov 9, 3:00-3:30 PM MT (Zoom).\nNov 24, 2026: The recruiter said the Nov 9 interview with Gavin got positive feedback. The next step is a 30-minute interview with another member of Gavin's team; Lee submitted availability, time TBD. Nov 30, 2026: Next interview confirmed Mon Nov 30, 2:00-2:30 PM MT with Luke Stahlman (Staff CSA), Zoom. Dec 1, 2026: GitLab rescheduled the Luke Stahlman interview from Mon Nov 30 2:00 PM to Tue Dec 1, 12:30-1:00 PM MT (Zoom)."
+      "notes": "Applied by Scout Oct 19, 2026 9:22 AM MT with CSE resume. Pay not on posting.\nOct 21: Recruiter screening call scheduled for Mon Oct 26, 11:00\u201311:30 AM MT.\nOct 26: GitLab rescheduled the recruiter screen to Thu Oct 29, 12:30-1:00 PM MT.\nOct 30, 2026: Passed recruiter screen. Next interview with the Manager of Customer Success Management; Lee submitted availability Oct 30, time TBD.\nNov 2, 2026: GitLab said Lee's submitted times don't work this week; interview with the Manager of Customer Success Management expected sometime next week (week of Nov 9), time TBD. Nov 4, 2026: Interview with the Manager of Customer Success Management scheduled Mon Nov 9, 3:00-3:30 PM MT (Zoom).\nNov 24, 2026: The recruiter said the Nov 9 interview with the hiring manager got positive feedback. The next step is a 30-minute interview with another member of the hiring manager's team; Lee submitted availability, time TBD. Nov 30, 2026: Next interview confirmed Mon Nov 30, 2:00-2:30 PM MT with a Staff CSA, Zoom. Dec 1, 2026: GitLab rescheduled the Staff CSA interview from Mon Nov 30 2:00 PM to Tue Dec 1, 12:30-1:00 PM MT (Zoom)."
     },
     {
       "id": "stripe-tam-billing",
@@ -3011,7 +3011,7 @@
           "kind": "Video interview (Zoom) with Sr. Director, Customer Success"
         }
       ],
-      "notes": "Nov 23, 2026: Recruiter said panel interviews will finish before a final-round decision; update expected next week. Nov 30, 2026: Everpure Talent Ops scheduled a video interview Tue Dec 1, 5:00-5:45 PM MT. Dec 3, 2026: Everpure scheduled a second video interview Thu Dec 3, 12:00-12:30 PM MT with Aaron Kramer (Sr. Director, Customer Success)."
+      "notes": "Nov 23, 2026: Recruiter said panel interviews will finish before a final-round decision; update expected next week. Nov 30, 2026: Everpure Talent Ops scheduled a video interview Tue Dec 1, 5:00-5:45 PM MT. Dec 3, 2026: Everpure scheduled a second video interview Thu Dec 3, 12:00-12:30 PM MT with the Sr. Director of Customer Success."
     },
     {
       "id": "divine-talent-ai-ml-engineer",
@@ -3035,7 +3035,7 @@
         {
           "id": "wgu-senior-cloud-engineer-1",
           "at": "2026-12-04T09:00",
-          "kind": "Virtual interview (Teams, 30 min) with Ethan Hall"
+          "kind": "Virtual interview (Teams, 30 min)"
         },
         {
           "id": "wgu-senior-cloud-engineer-2",
@@ -3043,7 +3043,7 @@
           "kind": "Round 2 virtual interview (Teams, 1 hour)"
         }
       ],
-      "notes": "Dec 3, 2026: Sage scheduling assistant invited Lee to a 30-minute virtual interview; confirmed Fri Dec 4, 2026, 9:00 AM MT via Microsoft Teams with Ethan Hall. Dec 7, 2026: Sage invited Lee to schedule a 1-hour virtual interview for the next round. Time not booked yet (first options offered: Tue Dec 8, 3:00/3:15/3:30 PM MT). Dec 7, 2026: Round two confirmed for Tue Dec 8, 2026 at 3:30 PM MT (1 hour, Teams)."
+      "notes": "Dec 3, 2026: Sage scheduling assistant invited Lee to a 30-minute virtual interview; confirmed Fri Dec 4, 2026, 9:00 AM MT via Microsoft Teams with an interviewer. Dec 7, 2026: Sage invited Lee to schedule a 1-hour virtual interview for the next round. Time not booked yet (first options offered: Tue Dec 8, 3:00/3:15/3:30 PM MT). Dec 7, 2026: Round two confirmed for Tue Dec 8, 2026 at 3:30 PM MT (1 hour, Teams)."
     },
     {
       "id": "databricks-delivery-solutions-architect-dnb",
