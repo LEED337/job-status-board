@@ -1,7 +1,7 @@
 {
   "version": 1,
   "owner": "Lee Denning",
-  "updatedAt": "2026-12-07T15:49:59Z",
+  "updatedAt": "2026-12-08T15:35:12Z",
   "applications": [
     {
       "id": "app-gc-ai-csm",
@@ -1940,11 +1940,17 @@
       "company": "Atlassian",
       "role": "Senior Solutions Architect (REQ-2026-2424)",
       "jobUrl": "https://careers-americas.icims.com/jobs/26716/senior-solutions-architect/job",
-      "status": "Applied",
+      "status": "Interviewing",
       "appliedOn": "2026-11-02",
       "location": "Remote (US)",
-      "interviews": [],
-      "notes": "$149.4K-$235K. CSE resume. Applied Nov 2, 2026 ~9:18 AM MT."
+      "interviews": [
+        {
+          "id": "atlassian-sr-sa-recruiter-screen",
+          "at": "2026-12-14T07:00",
+          "kind": "Recruiter screening (30 min, Zoom)"
+        }
+      ],
+      "notes": "$149.4K-$235K. CSE resume. Applied Nov 2, 2026 ~9:18 AM MT. Dec 7, 2026: Recruiter invited Lee to a 30-minute screening call. The screen was first set for Thu Dec 10, 7:00 AM MT, then moved to Mon Dec 14, 2026, 7:00-7:30 AM MT (Zoom)."
     },
     {
       "id": "peraton-sr-aws-cloud-architect",
@@ -2656,11 +2662,11 @@
       "company": "Caylent",
       "role": "Senior Cloud Architect",
       "jobUrl": "https://job-boards.greenhouse.io/caylent/jobs/5825794004",
-      "status": "Applied",
+      "status": "Not hired",
       "appliedOn": "2026-11-11",
       "location": "Remote (US)",
       "interviews": [],
-      "notes": "Applied Nov 11, 2026 via Greenhouse (CSE resume). Pay $150K–$170K."
+      "notes": "Applied Nov 11, 2026 via Greenhouse (CSE resume). Pay $150K–$170K. Dec 8, 2026: Rejection email received."
     },
     {
       "id": "blue-mantis-cloud-csm",
@@ -3030,9 +3036,14 @@
           "id": "wgu-senior-cloud-engineer-1",
           "at": "2026-12-04T09:00",
           "kind": "Virtual interview (Teams, 30 min) with Ethan Hall"
+        },
+        {
+          "id": "wgu-senior-cloud-engineer-2",
+          "at": "2026-12-08T15:30",
+          "kind": "Round 2 virtual interview (Teams, 1 hour)"
         }
       ],
-      "notes": "Dec 3, 2026: Sage scheduling assistant invited Lee to a 30-minute virtual interview; confirmed Fri Dec 4, 2026, 9:00 AM MT via Microsoft Teams with Ethan Hall. Dec 7, 2026: Sage invited Lee to schedule a 1-hour virtual interview for the next round. Time not booked yet (first options offered: Tue Dec 8, 3:00/3:15/3:30 PM MT)."
+      "notes": "Dec 3, 2026: Sage scheduling assistant invited Lee to a 30-minute virtual interview; confirmed Fri Dec 4, 2026, 9:00 AM MT via Microsoft Teams with Ethan Hall. Dec 7, 2026: Sage invited Lee to schedule a 1-hour virtual interview for the next round. Time not booked yet (first options offered: Tue Dec 8, 3:00/3:15/3:30 PM MT). Dec 7, 2026: Round two confirmed for Tue Dec 8, 2026 at 3:30 PM MT (1 hour, Teams)."
     },
     {
       "id": "databricks-delivery-solutions-architect-dnb",
