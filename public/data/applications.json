@@ -1,7 +1,7 @@
 {
   "version": 1,
   "owner": "Lee Denning",
-  "updatedAt": "2026-12-08T15:52:58Z",
+  "updatedAt": "2026-12-10T22:52:20Z",
   "applications": [
     {
       "id": "app-gc-ai-csm",
@@ -1227,7 +1227,7 @@
       "company": "GitLab",
       "role": "Customer Success Architect",
       "jobUrl": "https://job-boards.greenhouse.io/gitlab/jobs/8877426002",
-      "status": "Interviewing",
+      "status": "Not hired",
       "appliedOn": "2026-10-19",
       "location": "Remote US",
       "interviews": [
@@ -1247,7 +1247,7 @@
           "kind": "Interview with Staff Customer Success Architect (30 min, Zoom)"
         }
       ],
-      "notes": "Applied by Scout Oct 19, 2026 9:22 AM MT with CSE resume. Pay not on posting.\nOct 21: Recruiter screening call scheduled for Mon Oct 26, 11:00\u201311:30 AM MT.\nOct 26: GitLab rescheduled the recruiter screen to Thu Oct 29, 12:30-1:00 PM MT.\nOct 30, 2026: Passed recruiter screen. Next interview with the Manager of Customer Success Management; Lee submitted availability Oct 30, time TBD.\nNov 2, 2026: GitLab said Lee's submitted times don't work this week; interview with the Manager of Customer Success Management expected sometime next week (week of Nov 9), time TBD. Nov 4, 2026: Interview with the Manager of Customer Success Management scheduled Mon Nov 9, 3:00-3:30 PM MT (Zoom).\nNov 24, 2026: The recruiter said the Nov 9 interview with the hiring manager got positive feedback. The next step is a 30-minute interview with another member of the hiring manager's team; Lee submitted availability, time TBD. Nov 30, 2026: Next interview confirmed Mon Nov 30, 2:00-2:30 PM MT with a Staff CSA, Zoom. Dec 1, 2026: GitLab rescheduled the Staff CSA interview from Mon Nov 30 2:00 PM to Tue Dec 1, 12:30-1:00 PM MT (Zoom)."
+      "notes": "Applied by Scout Oct 19, 2026 9:22 AM MT with CSE resume. Pay not on posting.\nOct 21: Recruiter screening call scheduled for Mon Oct 26, 11:00\u201311:30 AM MT.\nOct 26: GitLab rescheduled the recruiter screen to Thu Oct 29, 12:30-1:00 PM MT.\nOct 30, 2026: Passed recruiter screen. Next interview with the Manager of Customer Success Management; Lee submitted availability Oct 30, time TBD.\nNov 2, 2026: GitLab said Lee's submitted times don't work this week; interview with the Manager of Customer Success Management expected sometime next week (week of Nov 9), time TBD. Nov 4, 2026: Interview with the Manager of Customer Success Management scheduled Mon Nov 9, 3:00-3:30 PM MT (Zoom).\nNov 24, 2026: The recruiter said the Nov 9 interview with the hiring manager got positive feedback. The next step is a 30-minute interview with another member of the hiring manager's team; Lee submitted availability, time TBD. Nov 30, 2026: Next interview confirmed Mon Nov 30, 2:00-2:30 PM MT with a Staff CSA, Zoom. Dec 1, 2026: GitLab rescheduled the Staff CSA interview from Mon Nov 30 2:00 PM to Tue Dec 1, 12:30-1:00 PM MT (Zoom).\nDec 10, 2026: Lee said he was not selected; marked Not hired."
     },
     {
       "id": "stripe-tam-billing",
@@ -2261,7 +2261,7 @@
       "company": "Mandiant (Google Cloud)",
       "role": "Cyber Defense Detection Engineer",
       "jobUrl": "https://www.google.com/about/careers/applications/jobs/results/87068925161808582-cyber-defense-detection-engineer-mandiant-google-cloud",
-      "status": "Interviewing",
+      "status": "Applied",
       "appliedOn": "2026-11-05",
       "location": "Remote (US)",
       "interviews": [],
@@ -2634,7 +2634,7 @@
       "company": "1Password",
       "role": "Senior Technical Account Manager",
       "jobUrl": "https://jobs.ashbyhq.com/1password/8a51778c-a965-4f42-b2ba-dbfdffbea883",
-      "status": "Interviewing",
+      "status": "Not hired",
       "appliedOn": "2026-11-10",
       "location": "Remote",
       "interviews": [
@@ -2644,7 +2644,7 @@
           "kind": "Interview with TAM manager (45 min)"
         }
       ],
-      "notes": "Nov 10, 2026: After the Staff TAM decision, the recruiter offered to put Lee forward for this Sr TAM role at ~$145K-$155K base + $20K OTE; Lee accepted and asked to be put forward. Separate from the Sep 2026 Senior TAM application (onepassword-sr-tam). Nov 10, 2026: Invited to the next interview round; the recruiter said it would be with an interviewer and the TAM manager (45 min). Confirmed for Tue Nov 17, 2026, 7:30-8:15 AM MT on Zoom with the TAM manager."
+      "notes": "Nov 10, 2026: After the Staff TAM decision, the recruiter offered to put Lee forward for this Sr TAM role at ~$145K-$155K base + $20K OTE; Lee accepted and asked to be put forward. Separate from the Sep 2026 Senior TAM application (onepassword-sr-tam). Nov 10, 2026: Invited to the next interview round; the recruiter said it would be with an interviewer and the TAM manager (45 min). Confirmed for Tue Nov 17, 2026, 7:30-8:15 AM MT on Zoom with the TAM manager. Dec 10, 2026: Lee said he was not selected; marked Not hired."
     },
     {
       "id": "tech2i-solutions-architect-proposal-strategy",
@@ -2772,7 +2772,7 @@
       "company": "Oracle",
       "role": "Customer Engineering Architect",
       "jobUrl": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/344031",
-      "status": "Interviewing",
+      "status": "Ghosted",
       "appliedOn": "2026-11-12",
       "location": "Nashville, TN / US",
       "interviews": [
