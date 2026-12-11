@@ -1,7 +1,7 @@
 {
   "version": 1,
   "owner": "Lee Denning",
-  "updatedAt": "2026-12-10T22:52:20Z",
+  "updatedAt": "2026-12-11T15:43:07Z",
   "applications": [
     {
       "id": "app-gc-ai-csm",
@@ -2206,11 +2206,11 @@
       "company": "Western Governors University",
       "role": "Incident Response Analyst II",
       "jobUrl": "https://wgu.wd5.myworkdayjobs.com/en-US/External/job/Incident-Response-Analyst-II_JR-026295",
-      "status": "Applied",
+      "status": "Not hired",
       "appliedOn": "2026-11-04",
       "location": "Salt Lake City, UT",
       "interviews": [],
-      "notes": "Applied Nov 4, 2026 ~4:40 PM MT with CSE_Resume (Lee self-applied). Workday JR-026295."
+      "notes": "Applied Nov 4, 2026 ~4:40 PM MT with CSE_Resume (Lee self-applied). Workday JR-026295. Dec 11, 2026: WGU emailed that they're moving forward with other candidates."
     },
     {
       "id": "wgu-intern-data-governance",
@@ -2261,11 +2261,11 @@
       "company": "Mandiant (Google Cloud)",
       "role": "Cyber Defense Detection Engineer",
       "jobUrl": "https://www.google.com/about/careers/applications/jobs/results/87068925161808582-cyber-defense-detection-engineer-mandiant-google-cloud",
-      "status": "Applied",
+      "status": "Not hired",
       "appliedOn": "2026-11-05",
       "location": "Remote (US)",
       "interviews": [],
-      "notes": "Applied Nov 5, 2026 ~11:15 PM MT through an old AWS colleague's Google/Mandiant referral portal. Posted range $112K–$161K + 15% bonus target + equity. Remote US (Ohio listed as a remote location); travel up to 20%. Nov 9, 2026: Google emailed to move forward with the application; next step is an online assessment due Nov 13, 2026 by 1:03 PM MT (email didn't name the role; this is Lee's only Google application on the board). Nov 9, 2026: Lee passed the online assessment; waiting on next steps."
+      "notes": "Applied Nov 5, 2026 ~11:15 PM MT through an old AWS colleague's Google/Mandiant referral portal. Posted range $112K–$161K + 15% bonus target + equity. Remote US (Ohio listed as a remote location); travel up to 20%. Nov 9, 2026: Google emailed to move forward with the application; next step is an online assessment due Nov 13, 2026 by 1:03 PM MT (email didn't name the role; this is Lee's only Google application on the board). Nov 9, 2026: Lee passed the online assessment; waiting on next steps. Dec 11, 2026: Google recruiting emailed that they decided not to proceed."
     },
     {
       "id": "extra-space-associate-swe",
@@ -2409,11 +2409,11 @@
       "company": "Western Governors University",
       "role": "Associate Software Engineer",
       "jobUrl": "https://wgu.wd5.myworkdayjobs.com/en-US/External/job/Associate-Software-Engineer_JR-026548",
-      "status": "Applied",
+      "status": "Not hired",
       "appliedOn": "2026-11-06",
       "location": "Salt Lake City, UT (in office 5 days/week)",
       "interviews": [],
-      "notes": "Applied Nov 6, 2026 ~9:34 AM MT via Workday (confirmation email). Separate from Incident Response Analyst II (JR-026295), Intern Data Governance (JR-026370), and Senior Cloud Engineer. Posting JR-026548; pay $73,800–$110,700."
+      "notes": "Applied Nov 6, 2026 ~9:34 AM MT via Workday (confirmation email). Separate from Incident Response Analyst II (JR-026295), Intern Data Governance (JR-026370), and Senior Cloud Engineer. Posting JR-026548; pay $73,800–$110,700. Dec 11, 2026: WGU emailed that they're moving forward with other candidates."
     },
     {
       "id": "chainguard-nov6",
@@ -3028,7 +3028,7 @@
       "id": "wgu-senior-cloud-engineer",
       "company": "Western Governors University",
       "role": "Senior Cloud Engineer",
-      "status": "Interviewing",
+      "status": "Not hired",
       "appliedOn": "2026-12-01",
       "location": "",
       "interviews": [
@@ -3043,7 +3043,7 @@
           "kind": "Round 2 virtual interview (Teams, 1 hour)"
         }
       ],
-      "notes": "Dec 3, 2026: Sage scheduling assistant invited Lee to a 30-minute virtual interview; confirmed Fri Dec 4, 2026, 9:00 AM MT via Microsoft Teams with an interviewer. Dec 7, 2026: Sage invited Lee to schedule a 1-hour virtual interview for the next round. Time not booked yet (first options offered: Tue Dec 8, 3:00/3:15/3:30 PM MT). Dec 7, 2026: Round two confirmed for Tue Dec 8, 2026 at 3:30 PM MT (1 hour, Teams)."
+      "notes": "Dec 3, 2026: Sage scheduling assistant invited Lee to a 30-minute virtual interview; confirmed Fri Dec 4, 2026, 9:00 AM MT via Microsoft Teams with an interviewer. Dec 7, 2026: Sage invited Lee to schedule a 1-hour virtual interview for the next round. Time not booked yet (first options offered: Tue Dec 8, 3:00/3:15/3:30 PM MT). Dec 7, 2026: Round two confirmed for Tue Dec 8, 2026 at 3:30 PM MT (1 hour, Teams). Dec 10, 2026: WGU said interview feedback was highly positive and asked to discuss next steps. Dec 10, 2026: Lee declined and decided to stay in his current role at Workday."
     },
     {
       "id": "databricks-delivery-solutions-architect-dnb",
