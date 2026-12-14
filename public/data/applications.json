@@ -1,7 +1,7 @@
 {
   "version": 1,
   "owner": "Lee Denning",
-  "updatedAt": "2026-12-11T15:43:07Z",
+  "updatedAt": "2026-12-14T14:00:25Z",
   "applications": [
     {
       "id": "app-gc-ai-csm",
@@ -1481,7 +1481,7 @@
       "company": "Everpure",
       "role": "Customer Success Manager - Commercial Segment",
       "jobUrl": "https://job-boards.greenhouse.io/purestorage/jobs/8310782",
-      "status": "Interviewing",
+      "status": "Not hired",
       "appliedOn": "2026-10-22",
       "location": "Lehi, UT (also Raleigh, NC / Santa Clara, CA)",
       "interviews": [
@@ -1496,7 +1496,7 @@
           "kind": "Panel interview"
         }
       ],
-      "notes": "Applied Oct 22, 2026 via internal referral from a friend. $82K\u2013$171K base. Separate from the earlier Everpure DSE process and the Senior Service Account Manager application. Oct 30, 2026: Recruiter called; since Lee already went through the Everpure interview loop, he'll meet directly with the hiring manager. Likely Wed Nov 4, 2026; time TBD. Oct 30, 2026: Interview confirmed Tue Nov 3, 11:00-11:45 AM MT with the hiring manager. Nov 5, 2026: The recruiter emailed that the hiring manager was impressed and wants to move Lee to the panel interview; Lee replied with next-week availability (Mon Nov 9 8am-2pm and 4-7pm MT; Tue Nov 10 8am-7pm MT blocks among others). Panel time TBD. Nov 6, 2026: A recruiter scheduled the panel video interview for Thu Nov 12, 2026, 11:00 AM–12:00 PM MT with the Director of Customer Success, a Senior Customer Success Manager, and another Senior Customer Success Manager. Nov 10, 2026: The calendar invite for the Nov 12 panel lists an Evergreen//One CSM, a Senior Customer Success Manager, and the Director of Customer Success."
+      "notes": "Applied Oct 22, 2026 via internal referral from a friend. $82K\u2013$171K base. Separate from the earlier Everpure DSE process and the Senior Service Account Manager application. Oct 30, 2026: Recruiter called; since Lee already went through the Everpure interview loop, he'll meet directly with the hiring manager. Likely Wed Nov 4, 2026; time TBD. Oct 30, 2026: Interview confirmed Tue Nov 3, 11:00-11:45 AM MT with the hiring manager. Nov 5, 2026: The recruiter emailed that the hiring manager was impressed and wants to move Lee to the panel interview; Lee replied with next-week availability (Mon Nov 9 8am-2pm and 4-7pm MT; Tue Nov 10 8am-7pm MT blocks among others). Panel time TBD. Nov 6, 2026: A recruiter scheduled the panel video interview for Thu Nov 12, 2026, 11:00 AM–12:00 PM MT with the Director of Customer Success, a Senior Customer Success Manager, and another Senior Customer Success Manager. Nov 10, 2026: The calendar invite for the Nov 12 panel lists an Evergreen//One CSM, a Senior Customer Success Manager, and the Director of Customer Success. Dec 14, 2026: Lee confirmed Everpure offered $118K base salary and he politely declined."
     },
     {
       "id": "duplocloud-solutions-architect",
@@ -2514,11 +2514,11 @@
       "id": "intermountain-ai-ml-engineer",
       "company": "Intermountain Health",
       "role": "AI/ML Engineer",
-      "status": "Interviewing",
+      "status": "Applied",
       "appliedOn": "2026-11-09",
       "location": "Salt Lake City, UT (remote-eligible)",
       "interviews": [],
-      "notes": "Applied Nov 9, 2026 ~10:07 PM MT via Workday (R187019), referred by a friend at Intermountain. $98K–$118K. Nov 10, 2026: The recruiter started the interview process and sent prescreening questions; Lee completed them the same day. Next step time TBD."
+      "notes": "Applied Nov 9, 2026 ~10:07 PM MT via Workday (R187019), referred by a friend at Intermountain. $98K–$118K. Nov 10, 2026: The recruiter started the interview process and sent prescreening questions; Lee completed them the same day. Next step time TBD. Dec 14, 2026: Lee hasn't interviewed with anyone yet."
     },
     {
       "id": "cotiviti-intern-gen-ai-research-engineer",
