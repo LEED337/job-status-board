@@ -1,7 +1,7 @@
 {
   "version": 1,
   "owner": "Lee Denning",
-  "updatedAt": "2026-12-14T14:00:25Z",
+  "updatedAt": "2026-12-14T15:49:30Z",
   "applications": [
     {
       "id": "app-gc-ai-csm",
@@ -2217,11 +2217,11 @@
       "company": "Western Governors University",
       "role": "Intern, Data Governance",
       "jobUrl": "https://wgu.wd5.myworkdayjobs.com/en-US/External/job/Intern---Technical-Writing_JR-026370",
-      "status": "Applied",
+      "status": "Not hired",
       "appliedOn": "2026-11-04",
       "location": "Salt Lake City, UT (part-time)",
       "interviews": [],
-      "notes": "Part-time. Applied Nov 4, 2026 ~4:40 PM MT with CSE_Resume (Lee self-applied). Workday JR-026370."
+      "notes": "Part-time. Applied Nov 4, 2026 ~4:40 PM MT with CSE_Resume (Lee self-applied). Workday JR-026370. Dec 14, 2026: WGU emailed that they're moving forward with other candidates."
     },
     {
       "id": "safebreach-tam",
@@ -3054,6 +3054,17 @@
       "location": "Remote (US)",
       "interviews": [],
       "notes": "Greenhouse confirmation Dec 2, 2026."
+    },
+    {
+      "id": "ancestry-senior-site-reliability-engineer",
+      "company": "Ancestry",
+      "role": "Senior Site Reliability Engineer",
+      "jobUrl": "https://ancestry.wd501.myworkdayjobs.com/Careers/job/Remote/Site-Reliability-Engineer_R003448",
+      "status": "Not hired",
+      "appliedOn": "2026-11-15",
+      "location": "Remote",
+      "interviews": [],
+      "notes": "Applied Nov 15, 2026 ~6:21 PM MT via Workday (R003448), referred by Rohit Rawat. Dec 13, 2026: Ancestry emailed that they decided not to move forward."
     }
   ]
 }
