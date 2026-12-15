@@ -1,7 +1,7 @@
 {
   "version": 1,
   "owner": "Lee Denning",
-  "updatedAt": "2026-12-14T15:49:30Z",
+  "updatedAt": "2026-12-15T15:49:13Z",
   "applications": [
     {
       "id": "app-gc-ai-csm",
@@ -1940,7 +1940,7 @@
       "company": "Atlassian",
       "role": "Senior Solutions Architect (REQ-2026-2424)",
       "jobUrl": "https://careers-americas.icims.com/jobs/26716/senior-solutions-architect/job",
-      "status": "Interviewing",
+      "status": "Not hired",
       "appliedOn": "2026-11-02",
       "location": "Remote (US)",
       "interviews": [
@@ -1950,7 +1950,7 @@
           "kind": "Recruiter screening (30 min, Zoom)"
         }
       ],
-      "notes": "$149.4K-$235K. CSE resume. Applied Nov 2, 2026 ~9:18 AM MT. Dec 7, 2026: Recruiter invited Lee to a 30-minute screening call. The screen was first set for Thu Dec 10, 7:00 AM MT, then moved to Mon Dec 14, 2026, 7:00-7:30 AM MT (Zoom)."
+      "notes": "$149.4K-$235K. CSE resume. Applied Nov 2, 2026 ~9:18 AM MT. Dec 7, 2026: Recruiter invited Lee to a 30-minute screening call. The screen was first set for Thu Dec 10, 7:00 AM MT, then moved to Mon Dec 14, 2026, 7:00-7:30 AM MT (Zoom). Dec 15, 2026: Atlassian emailed that the team is moving forward with other candidates."
     },
     {
       "id": "peraton-sr-aws-cloud-architect",
