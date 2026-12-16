@@ -1,7 +1,7 @@
 {
   "version": 1,
   "owner": "Lee Denning",
-  "updatedAt": "2026-12-15T15:49:13Z",
+  "updatedAt": "2026-12-16T15:31:33Z",
   "applications": [
     {
       "id": "app-gc-ai-csm",
@@ -2514,11 +2514,11 @@
       "id": "intermountain-ai-ml-engineer",
       "company": "Intermountain Health",
       "role": "AI/ML Engineer",
-      "status": "Applied",
+      "status": "Not hired",
       "appliedOn": "2026-11-09",
       "location": "Salt Lake City, UT (remote-eligible)",
       "interviews": [],
-      "notes": "Applied Nov 9, 2026 ~10:07 PM MT via Workday (R187019), referred by a friend at Intermountain. $98K–$118K. Nov 10, 2026: The recruiter started the interview process and sent prescreening questions; Lee completed them the same day. Next step time TBD. Dec 14, 2026: Lee hasn't interviewed with anyone yet."
+      "notes": "Applied Nov 9, 2026 ~10:07 PM MT via Workday (R187019), referred by a friend at Intermountain. $98K–$118K. Nov 10, 2026: The recruiter started the interview process and sent prescreening questions; Lee completed them the same day. Next step time TBD. Dec 14, 2026: Lee hasn't interviewed with anyone yet. Dec 15, 2026: Intermountain Health emailed that Lee does not meet the minimum qualifications and they are moving forward with other candidates."
     },
     {
       "id": "cotiviti-intern-gen-ai-research-engineer",
