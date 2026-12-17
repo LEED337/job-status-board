@@ -1,7 +1,7 @@
 {
   "version": 1,
   "owner": "Lee Denning",
-  "updatedAt": "2026-12-16T15:31:33Z",
+  "updatedAt": "2026-12-17T15:34:02Z",
   "applications": [
     {
       "id": "app-gc-ai-csm",
@@ -2449,11 +2449,11 @@
       "id": "familysearch-sde5-aws-cloud-architect",
       "company": "FamilySearch",
       "role": "Software Dev Engineer 5-AWS Cloud Architect",
-      "status": "Applied",
+      "status": "Not hired",
       "appliedOn": "2026-11-07",
       "location": "Lehi, UT",
       "interviews": [],
-      "notes": "Applied Nov 7, 2026 ~9:53 PM MT. Church Employment confirmation email for Family Search Software Dev Engineer 5-AWS Cloud Architect (Lehi, UT) - 379007. The posting describes a Staff Cloud Platform Architect – Networks & IAM (AWS) role."
+      "notes": "Applied Nov 7, 2026 ~9:53 PM MT. Church Employment confirmation email for Family Search Software Dev Engineer 5-AWS Cloud Architect (Lehi, UT) - 379007. The posting describes a Staff Cloud Platform Architect – Networks & IAM (AWS) role. Dec 16, 2026: Church Employment emailed that the hiring team reviewed the application for FamilySearch Software Dev Engineer 6-AWS Cloud Architect (Lehi, UT) (379007) and decided not to move it forward."
     },
     {
       "id": "keyfactor-associate-swe",
@@ -2843,11 +2843,11 @@
       "company": "Gurobi",
       "role": "Technical Account Manager",
       "jobUrl": "https://www.linkedin.com/jobs/view/4406688437/",
-      "status": "Applied",
+      "status": "Not hired",
       "appliedOn": "2026-11-12",
       "location": "Remote US",
       "interviews": [],
-      "notes": "Applied Nov 12, 2026. Applied by Lee directly."
+      "notes": "Applied Nov 12, 2026. Applied by Lee directly. Dec 16, 2026: Gurobi emailed that they decided to pursue other candidates who are a better fit for the role."
     },
     {
       "id": "safe-security-forward-deployed-engineer",
