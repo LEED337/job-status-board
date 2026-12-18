@@ -1,7 +1,7 @@
 {
   "version": 1,
   "owner": "Lee Denning",
-  "updatedAt": "2026-12-17T15:34:02Z",
+  "updatedAt": "2026-12-18T15:35:06Z",
   "applications": [
     {
       "id": "app-gc-ai-csm",
@@ -2173,11 +2173,11 @@
       "company": "Wiz",
       "role": "Technical Product Expert - US Public Sector (East Coast)",
       "jobUrl": "https://job-boards.greenhouse.io/wizinc/jobs/4708704006",
-      "status": "Applied",
+      "status": "Not hired",
       "appliedOn": "2026-11-04",
       "location": "Remote (USA)",
       "interviews": [],
-      "notes": "$163K–$223K base. Applied Nov 4, 2026 ~3:45 PM MT with TAM_Resume (Scout). Greenhouse wizinc 4708704006."
+      "notes": "$163K–$223K base. Applied Nov 4, 2026 ~3:45 PM MT with TAM_Resume (Scout). Greenhouse wizinc 4708704006. Dec 17, 2026: Wiz emailed that the Technical Product Expert - US Public Sector (East Coast) position has been filled and they will not be moving forward with additional applications."
     },
     {
       "id": "wiz-sec-eng-product-prod-infra",
