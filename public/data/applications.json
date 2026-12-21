@@ -1,7 +1,7 @@
 {
   "version": 1,
   "owner": "Lee Denning",
-  "updatedAt": "2026-12-18T15:35:06Z",
+  "updatedAt": "2026-12-21T15:51:01Z",
   "applications": [
     {
       "id": "app-gc-ai-csm",
@@ -341,11 +341,11 @@
       "company": "iFIT",
       "role": "Junior AI Engineer",
       "jobUrl": "https://www.linkedin.com/jobs/view/4476209299/",
-      "status": "Applied",
+      "status": "Not hired",
       "appliedOn": "2026-10-09",
       "location": "Remote (US; listed Logan, UT)",
       "interviews": [],
-      "notes": "Full-time, entry level. Pay not listed."
+      "notes": "Full-time, entry level. Pay not listed. Dec 21, 2026: iFIT emailed that they will not be moving forward with the application."
     },
     {
       "id": "leidos-ai-software-dev",
@@ -3065,6 +3065,16 @@
       "location": "Remote",
       "interviews": [],
       "notes": "Applied Nov 15, 2026 ~6:21 PM MT via Workday (R003448), referred by Rohit Rawat. Dec 13, 2026: Ancestry emailed that they decided not to move forward."
+    },
+    {
+      "id": "affirm-staff-technical-account-manager",
+      "company": "Affirm",
+      "role": "Staff Technical Account Manager",
+      "status": "Applied",
+      "appliedOn": "2026-12-19",
+      "location": "",
+      "interviews": [],
+      "notes": "Dec 19, 2026: Greenhouse confirmation (~11:11 AM MT) that Affirm received Lee's application for Staff Technical Account Manager."
     }
   ]
 }
