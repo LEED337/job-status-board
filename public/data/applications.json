@@ -1,7 +1,7 @@
 {
   "version": 1,
   "owner": "Lee Denning",
-  "updatedAt": "2026-12-21T15:51:01Z",
+  "updatedAt": "2026-12-22T15:47:25Z",
   "applications": [
     {
       "id": "app-gc-ai-csm",
@@ -3075,6 +3075,16 @@
       "location": "",
       "interviews": [],
       "notes": "Dec 19, 2026: Greenhouse confirmation (~11:11 AM MT) that Affirm received Lee's application for Staff Technical Account Manager."
+    },
+    {
+      "id": "netflix-sre-5-edge-security-open-connect",
+      "company": "Netflix",
+      "role": "Site Reliability Engineer 5, Edge Security & Reliability – Open Connect",
+      "status": "Applied",
+      "appliedOn": "2026-12-21",
+      "location": "",
+      "interviews": [],
+      "notes": "Dec 21, 2026: Netflix emailed (~9:13 AM MT) confirming receipt of Lee's application for Site Reliability Engineer 5, Edge Security & Reliability – Open Connect."
     }
   ]
 }
