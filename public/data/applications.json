@@ -1,7 +1,7 @@
 {
   "version": 1,
   "owner": "Lee Denning",
-  "updatedAt": "2026-12-22T15:47:25Z",
+  "updatedAt": "2026-12-25T15:50:35Z",
   "applications": [
     {
       "id": "app-gc-ai-csm",
@@ -708,10 +708,11 @@
       "company": "Akamai Technologies",
       "role": "Senior Technical Account Manager, Microsegmentation",
       "jobUrl": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3692",
-      "status": "Applied",
+      "status": "Not hired",
       "appliedOn": "2026-09-25",
       "location": "Remote \u00b7 US (FlexBase)",
-      "interviews": []
+      "interviews": [],
+      "notes": "Dec 25, 2026: Akamai emailed (~1:55 AM MT) that Lee was not selected for Senior Technical Account Manager, Microsegmentation (Job ID: 3692)."
     },
     {
       "id": "openai-ai-deploy-codex",
@@ -3085,6 +3086,28 @@
       "location": "",
       "interviews": [],
       "notes": "Dec 21, 2026: Netflix emailed (~9:13 AM MT) confirming receipt of Lee's application for Site Reliability Engineer 5, Edge Security & Reliability – Open Connect."
+    },
+    {
+      "id": "stopahack-remote-senior-soc-analyst",
+      "company": "StopAHack.com",
+      "role": "Remote Senior SOC Analyst",
+      "jobUrl": "https://www.linkedin.com/jobs/view/4506317160/",
+      "status": "Applied",
+      "appliedOn": "2026-12-24",
+      "location": "Remote, United States",
+      "interviews": [],
+      "notes": "Dec 24, 2026: LinkedIn emailed (~11:08 PM MT) that Lee's application was sent to StopAHack.com for Remote Senior SOC Analyst. The posting is a one-year, part-time engagement. LinkedIn's confirmation text says Applied on December 25, 2026, which is the UTC date."
+    },
+    {
+      "id": "true-zero-cloud-security-engineer-part-time",
+      "company": "True Zero Technologies",
+      "role": "Cloud Security Engineer - part-time (R-00250)",
+      "jobUrl": "https://jobs.lever.co/truezerotech/11d5fb81-462f-4ff8-8281-5e300755270d",
+      "status": "Applied",
+      "appliedOn": "2026-12-24",
+      "location": "Remote, United States",
+      "interviews": [],
+      "notes": "Dec 24, 2026: Lever emailed (~11:05 PM MT) confirming True Zero Technologies received Lee's application for Cloud Security Engineer - part-time (R-00250)."
     }
   ]
 }
