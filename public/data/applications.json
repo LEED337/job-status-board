@@ -1,7 +1,7 @@
 {
   "version": 1,
   "owner": "Lee Denning",
-  "updatedAt": "2026-12-25T15:50:35Z",
+  "updatedAt": "2026-12-29T15:44:17Z",
   "applications": [
     {
       "id": "app-gc-ai-csm",
@@ -228,10 +228,11 @@
       "company": "PwC",
       "role": "AWS Cloud Infrastructure Senior Associate",
       "jobUrl": "https://jobs-us.pwc.com/us/en/job/PUVPUIUS765104WDEXTERNALENUS/AWS-Cloud-Infrastructure-Senior-Associate",
-      "status": "Applied",
+      "status": "Not hired",
       "appliedOn": "2026-10-01",
       "location": "United States",
-      "interviews": []
+      "interviews": [],
+      "notes": "Dec 28, 2026: PwC emailed (~9:12 AM MT) that they will not be proceeding with the application for AWS Cloud Infrastructure Senior Associate."
     },
     {
       "id": "weka-sr-dse",
@@ -2388,11 +2389,11 @@
       "company": "Zafran Security",
       "role": "Technical Account Manager",
       "jobUrl": "https://jobs.ashbyhq.com/zafran-security/c0e29a3e-a9e6-40c5-8602-8c79d1d1982e",
-      "status": "Applied",
+      "status": "Not hired",
       "appliedOn": "2026-11-06",
       "location": "Remote (US)",
       "interviews": [],
-      "notes": "Applied Nov 6, 2026 ~9:03 AM MT via Ashby (confirmation email + Scout). LinkedIn job 4488037994. Pay not posted. Security resume; name Lee Denning."
+      "notes": "Applied Nov 6, 2026 ~9:03 AM MT via Ashby (confirmation email + Scout). LinkedIn job 4488037994. Pay not posted. Security resume; name Lee Denning. Dec 28, 2026: Zafran Security emailed (~9:48 AM MT) that they have decided to move forward with other applicants for the Technical Account Manager position."
     },
     {
       "id": "netapp-customer-success-engr-136281",
@@ -3092,11 +3093,11 @@
       "company": "StopAHack.com",
       "role": "Remote Senior SOC Analyst",
       "jobUrl": "https://www.linkedin.com/jobs/view/4506317160/",
-      "status": "Applied",
+      "status": "Not hired",
       "appliedOn": "2026-12-24",
       "location": "Remote, United States",
       "interviews": [],
-      "notes": "Dec 24, 2026: LinkedIn emailed (~11:08 PM MT) that Lee's application was sent to StopAHack.com for Remote Senior SOC Analyst. The posting is a one-year, part-time engagement. LinkedIn's confirmation text says Applied on December 25, 2026, which is the UTC date."
+      "notes": "Dec 24, 2026: LinkedIn emailed (~11:08 PM MT) that Lee's application was sent to StopAHack.com for Remote Senior SOC Analyst. The posting is a one-year, part-time engagement. LinkedIn's confirmation text says Applied on December 25, 2026, which is the UTC date. Dec 27, 2026: LinkedIn emailed (~11:09 PM MT) that StopAHack.com will not be moving forward with the application for Remote Senior SOC Analyst."
     },
     {
       "id": "true-zero-cloud-security-engineer-part-time",
